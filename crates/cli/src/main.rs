@@ -28,10 +28,10 @@ struct Args {
     /// Scene alias from calipers.toml, or a path. Defaults to CALIPERS_SCENE, then calipers.toml.
     #[arg(short = 's', long, global = true)]
     scene: Option<String>,
-    /// Unit of length the file is read in (mm, cm, m, in, ft), overriding its own.
+    /// Unit of length (mm, cm, m, in, ft) for a file that states none: STL, OBJ, and glTF, whose standard says metres.
     #[arg(long, global = true)]
     units: Option<String>,
-    /// Axis that points up in the file (y or z), overriding its own.
+    /// Axis that points up (y or z) for a file that states none: STL, OBJ, and glTF, whose standard says y.
     #[arg(long, global = true)]
     up: Option<String>,
     /// Directory to find calipers.toml from and read relative paths against (default: here).
