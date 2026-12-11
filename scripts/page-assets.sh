@@ -87,7 +87,7 @@ cat > "$replies/bore.request.json" <<'EOF'
 EOF
 "$cal" pick compose "$replies/bore.request.json" > "$replies/bore.pick.txt" 2>&1; echo "$? pick compose"
 "$cal" --no-daemon -s examples/scenes/tube-collar.mesh pick read "$replies/bore.pick.txt" > "$replies/bore.read.txt" 2>&1; echo "$? pick read"
-"$cal" pick link "$replies/bore.pick.txt" --base https://derekbreden.github.io/calipers/viewer/demo.html > "$replies/bore.link.txt" 2>&1; echo "$? pick link"
+"$cal" pick link "$replies/bore.pick.txt" --base https://calipers.derekbreden.com/viewer/demo.html > "$replies/bore.link.txt" 2>&1; echo "$? pick link"
 
 # The machine and the faucet, when a checkout is given.
 if [ -n "$machine_root" ]; then

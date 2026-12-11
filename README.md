@@ -2,7 +2,7 @@
 
 Geometry instruments for coding agents: measure, look at, point into and check any CAD export.
 
-**[Read the landing page](https://derekbreden.github.io/calipers/)** for what each instrument does, with real output.
+**[Read the landing page](https://calipers.derekbreden.com/)** for what each instrument does, with real output.
 
 An agent reasoning from a screenshot guesses. An agent with calipers asks:
 
