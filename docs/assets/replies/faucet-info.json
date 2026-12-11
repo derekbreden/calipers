@@ -1,0 +1,33 @@
+{
+  "elapsed_ms": 68.422208,
+  "ok": true,
+  "result": {
+    "bounds_mm": [
+      [
+        -60.0,
+        -149.07247924804688,
+        -350.0
+      ],
+      [
+        60.0,
+        60.0,
+        242.71051025390625
+      ]
+    ],
+    "digest": "5c2753af040ec36f82ab2bc30346efb532eedc83f153f2f214eee4c94dbfa3a1",
+    "features": 0,
+    "file_units": "mm",
+    "file_up": "z",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 68.08475,
+    "meta": {
+      "src": "ddb8c172482d034e136c130b884fe297d528809f3ef1484cc6f09d51b52e79ed"
+    },
+    "resident": false,
+    "scene": "hardware/faucet-layout/faucet-assembly.step.mesh",
+    "solids": 37,
+    "triangles": 847592,
+    "units": "mm"
+  }
+}

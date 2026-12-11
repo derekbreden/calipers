@@ -1,0 +1,241 @@
+{
+  "elapsed_ms": 176.65345900000003,
+  "ok": true,
+  "result": {
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "failed": 2,
+    "load_ms": 1.070708,
+    "passed": 2,
+    "pictures": [
+      {
+        "png": "docs/assets/check/03-no-part-cuts-into-another.png",
+        "rule": "no part cuts into another"
+      },
+      {
+        "png": "docs/assets/check/04-carriage-can-travel-12-5-mm-toward-the-bracket.png",
+        "rule": "carriage can travel 12.5 mm toward the bracket"
+      }
+    ],
+    "resident": false,
+    "rules": [
+      {
+        "kind": "gap",
+        "name": "motor clears the cover by 1.5 mm",
+        "pairs_checked": 1,
+        "pairs_failing": 0,
+        "rule": {
+          "gap": [
+            "motor",
+            "cover"
+          ],
+          "min": 1.5,
+          "name": "motor clears the cover by 1.5 mm"
+        },
+        "status": "pass",
+        "unit": "mm",
+        "unknown": [],
+        "value": 1.999999999999993,
+        "worst": {
+          "a": {
+            "id": "#2",
+            "name": "motor"
+          },
+          "b": {
+            "id": "#3",
+            "name": "cover"
+          },
+          "measure": "clearance_mm",
+          "point_a": [
+            35.000001757925105,
+            40.00000246109514,
+            54.799999237060554
+          ],
+          "point_b": [
+            35.0000017579251,
+            40.000002461095136,
+            56.79999923706055
+          ],
+          "surface_distance_mm": 1.999999999999993,
+          "value": 1.999999999999993
+        }
+      },
+      {
+        "kind": "gap",
+        "name": "carriage rides 1 mm above the plate",
+        "pairs_checked": 1,
+        "pairs_failing": 0,
+        "rule": {
+          "gap": [
+            "carriage",
+            "base_plate"
+          ],
+          "min": 1.0,
+          "name": "carriage rides 1 mm above the plate"
+        },
+        "status": "pass",
+        "unit": "mm",
+        "unknown": [],
+        "value": 0.9999999999999991,
+        "worst": {
+          "a": {
+            "id": "#4",
+            "name": "carriage"
+          },
+          "b": {
+            "id": "#0",
+            "name": "base_plate"
+          },
+          "measure": "clearance_mm",
+          "point_a": [
+            77.83223946212684,
+            55.0,
+            6.999999999999999
+          ],
+          "point_b": [
+            77.83223946212685,
+            55.0,
+            6.0
+          ],
+          "surface_distance_mm": 0.9999999999999991,
+          "value": 0.9999999999999991
+        }
+      },
+      {
+        "kind": "overlap",
+        "name": "no part cuts into another",
+        "pairs_checked": 13,
+        "pairs_failing": 1,
+        "rule": {
+          "max": 0.001,
+          "name": "no part cuts into another",
+          "overlap": [
+            "*",
+            "*"
+          ]
+        },
+        "status": "fail",
+        "unit": "mm3",
+        "unknown": [],
+        "value": 40.00000953674316,
+        "worst": {
+          "a": {
+            "id": "#0",
+            "name": "base_plate"
+          },
+          "b": {
+            "id": "#5",
+            "name": "limit_switch"
+          },
+          "translation_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "volume_mm3": 40.00000953674316
+        },
+        "worst_pairs": [
+          {
+            "a": {
+              "id": "#0",
+              "name": "base_plate"
+            },
+            "b": {
+              "id": "#5",
+              "name": "limit_switch"
+            },
+            "translation_mm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "volume_mm3": 40.00000953674316
+          }
+        ]
+      },
+      {
+        "kind": "move",
+        "moved": {
+          "id": "#4",
+          "name": "carriage"
+        },
+        "name": "carriage can travel 12.5 mm toward the bracket",
+        "pairs_checked": 2,
+        "pairs_failing": 1,
+        "rule": {
+          "against": "*",
+          "by": [
+            -12.5,
+            0.0,
+            0.0
+          ],
+          "max": 0.0,
+          "move": "carriage",
+          "name": "carriage can travel 12.5 mm toward the bracket",
+          "steps": 25
+        },
+        "status": "fail",
+        "translation_mm": [
+          -12.5,
+          0.0,
+          0.0
+        ],
+        "unit": "mm3",
+        "unknown": [],
+        "value": 195.0,
+        "worst": {
+          "a": {
+            "id": "#4",
+            "name": "carriage"
+          },
+          "b": {
+            "id": "#1",
+            "name": "bracket"
+          },
+          "translation_mm": [
+            -12.5,
+            0.0,
+            0.0
+          ],
+          "volume_mm3": 195.0
+        },
+        "worst_pairs": [
+          {
+            "a": {
+              "id": "#4",
+              "name": "carriage"
+            },
+            "b": {
+              "id": "#1",
+              "name": "bracket"
+            },
+            "translation_mm": [
+              -12.5,
+              0.0,
+              0.0
+            ],
+            "volume_mm3": 195.0
+          }
+        ]
+      },
+      {
+        "error": "no solid matches \"encoder\"; use calipers where to list names",
+        "kind": "gap",
+        "name": "the encoder clears the motor",
+        "rule": {
+          "gap": [
+            "encoder",
+            "motor"
+          ],
+          "min": 1.0,
+          "name": "the encoder clears the motor"
+        },
+        "status": "unknown",
+        "value": null
+      }
+    ],
+    "rules_file": "calipers.rules.toml",
+    "scene": "bracket.mesh",
+    "tolerance": 1e-6,
+    "unknown": 1
+  }
+}

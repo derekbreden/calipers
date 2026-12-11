@@ -1,0 +1,41 @@
+{
+  "elapsed_ms": 1.929291,
+  "ok": true,
+  "result": {
+    "data": {
+      "a": {
+        "id": "#2",
+        "name": "motor"
+      },
+      "b": {
+        "id": "#3",
+        "name": "cover"
+      },
+      "gap": {
+        "clearance_mm": 1.999999999999993,
+        "intersection_volume_mm3": 0.0,
+        "point_a": [
+          35.000001757925105,
+          40.00000246109514,
+          54.799999237060554
+        ],
+        "point_b": [
+          35.0000017579251,
+          40.000002461095136,
+          56.79999923706055
+        ],
+        "surface_distance_mm": 1.999999999999993,
+        "surface_only": false,
+        "unknown": [],
+        "volume_error": null
+      }
+    },
+    "digest": "f744e9a91479cf56c492a85181a1006503f460a322082505b86adfedc7fb39bf",
+    "format": "glb",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.661625,
+    "resident": false,
+    "scene": "bracket.glb",
+    "units": "mm"
+  }
+}

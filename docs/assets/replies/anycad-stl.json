@@ -1,0 +1,42 @@
+{
+  "elapsed_ms": 1.029625,
+  "ok": true,
+  "result": {
+    "data": {
+      "parts": [
+        {
+          "color": null,
+          "faces": 0,
+          "id": "#0",
+          "max_mm": [
+            79.0,
+            61.150001525878906,
+            54.79999923706055
+          ],
+          "min_mm": [
+            15.0,
+            18.850000381469727,
+            12.5
+          ],
+          "name": "motor",
+          "size_mm": [
+            64.0,
+            42.30000114440918,
+            42.29999923706055
+          ],
+          "triangles": 1164
+        }
+      ],
+      "scene_solids": 1,
+      "scene_triangles": 1164,
+      "selected_triangles": 1164
+    },
+    "digest": "8205c8a890ce4fbc00a42acea51fee7e6df5c8b4c9e9b339df6ed15f5ab56114",
+    "format": "stl",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 0.9809580000000001,
+    "resident": false,
+    "scene": "stl/motor.stl",
+    "units": "mm"
+  }
+}

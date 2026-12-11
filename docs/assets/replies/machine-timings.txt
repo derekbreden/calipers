@@ -1,0 +1,5 @@
+first picture ms: 1780.0689169999998
+same picture again ms: 81.73275000000001
+section ms: 38.181084
+first gap ms: 6.180708
+same gap again ms: 0.142917

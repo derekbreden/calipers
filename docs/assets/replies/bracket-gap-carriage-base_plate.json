@@ -1,0 +1,41 @@
+{
+  "elapsed_ms": 2.232208,
+  "ok": true,
+  "result": {
+    "data": {
+      "a": {
+        "id": "#4",
+        "name": "carriage"
+      },
+      "b": {
+        "id": "#0",
+        "name": "base_plate"
+      },
+      "gap": {
+        "clearance_mm": 0.9999999999999991,
+        "intersection_volume_mm3": 0.0,
+        "point_a": [
+          77.83223946212684,
+          55.0,
+          6.999999999999999
+        ],
+        "point_b": [
+          77.83223946212685,
+          55.0,
+          6.0
+        ],
+        "surface_distance_mm": 0.9999999999999991,
+        "surface_only": false,
+        "unknown": [],
+        "volume_error": null
+      }
+    },
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.800334,
+    "resident": false,
+    "scene": "bracket.mesh",
+    "units": "mm"
+  }
+}

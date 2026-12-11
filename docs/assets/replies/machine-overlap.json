@@ -1,0 +1,25 @@
+{
+  "elapsed_ms": 7.498291,
+  "ok": true,
+  "result": {
+    "data": {
+      "a": {
+        "id": "#6",
+        "name": "mq6-sensor/4"
+      },
+      "b": {
+        "id": "#7",
+        "name": "mq6-sensor/5"
+      },
+      "unknown": [],
+      "volume_mm3": 5.570562250971622
+    },
+    "digest": "558686fafc40a8fbad36d86a0106cf8b56e42a8502aa537340fb53b833ec9d8b",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 3.6927499999999998,
+    "resident": false,
+    "scene": "hardware/manifold-layout/enclosure-assembly.step.mesh",
+    "units": "mm"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "elapsed_ms": 3.6041659999999998,
+  "ok": true,
+  "result": {
+    "data": {
+      "candidate_solids": 4,
+      "neighbors": [
+        {
+          "color": [
+            0.34239163994789124,
+            0.36724647879600525,
+            0.4200332760810852
+          ],
+          "distance_mm": 0.9999999999999991,
+          "faces": 10,
+          "gap": {
+            "clearance_mm": 0.9999999999999991,
+            "intersection_volume_mm3": 0.0,
+            "point_a": [
+              77.83223946212684,
+              55.0,
+              6.999999999999999
+            ],
+            "point_b": [
+              77.83223946212685,
+              55.0,
+              6.0
+            ],
+            "surface_distance_mm": 0.9999999999999991,
+            "surface_only": false,
+            "unknown": [],
+            "volume_error": null
+          },
+          "id": "#0",
+          "max_mm": [
+            120.0,
+            80.0,
+            6.0
+          ],
+          "min_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "name": "base_plate",
+          "size_mm": [
+            120.0,
+            80.0,
+            6.0
+          ],
+          "triangles": 2332
+        },
+        {
+          "color": [
+            0.6038273572921753,
+            0.03310476616024971,
+            0.03310476616024971
+          ],
+          "distance_mm": 10.0,
+          "faces": 6,
+          "gap": {
+            "clearance_mm": 10.0,
+            "intersection_volume_mm3": 0.0,
+            "point_a": [
+              80.00000000000001,
+              25.0,
+              7.200000000000001
+            ],
+            "point_b": [
+              80.0,
+              15.0,
+              7.200000000000002
+            ],
+            "surface_distance_mm": 10.0,
+            "surface_only": false,
+            "unknown": [],
+            "volume_error": null
+          },
+          "id": "#5",
+          "max_mm": [
+            90.0,
+            15.0,
+            13.600000381469727
+          ],
+          "min_mm": [
+            80.0,
+            5.0,
+            5.599999904632568
+          ],
+          "name": "limit_switch",
+          "size_mm": [
+            10.0,
+            10.0,
+            8.000000476837158
+          ],
+          "triangles": 12
+        },
+        {
+          "color": [
+            0.027211781591176987,
+            0.027211781591176987,
+            0.03310476616024971
+          ],
+          "distance_mm": 11.149999618530273,
+          "faces": 12,
+          "gap": {
+            "clearance_mm": 11.149999618530273,
+            "intersection_volume_mm3": 0.0,
+            "point_a": [
+              79.0,
+              40.0,
+              20.0
+            ],
+            "point_b": [
+              79.0,
+              40.0,
+              31.149999618530273
+            ],
+            "surface_distance_mm": 11.149999618530273,
+            "surface_only": false,
+            "unknown": [],
+            "volume_error": null
+          },
+          "id": "#2",
+          "max_mm": [
+            79.0,
+            61.150001525878906,
+            54.79999923706055
+          ],
+          "min_mm": [
+            15.0,
+            18.850000381469727,
+            12.5
+          ],
+          "name": "motor",
+          "size_mm": [
+            64.0,
+            42.30000114440918,
+            42.29999923706055
+          ],
+          "triangles": 1164
+        },
+        {
+          "color": [
+            0.03310476616024971,
+            0.1473190039396286,
+            0.5704815983772278
+          ],
+          "distance_mm": 11.999999999999993,
+          "faces": 25,
+          "gap": {
+            "clearance_mm": 11.999999999999993,
+            "intersection_volume_mm3": 0.0,
+            "point_a": [
+              72.0,
+              55.0,
+              16.368594342736067
+            ],
+            "point_b": [
+              60.00000000000001,
+              55.00000000000001,
+              16.368594342736067
+            ],
+            "surface_distance_mm": 11.999999999999993,
+            "surface_only": false,
+            "unknown": [],
+            "volume_error": null
+          },
+          "id": "#1",
+          "max_mm": [
+            60.0,
+            75.0,
+            56.79999923706055
+          ],
+          "min_mm": [
+            10.0,
+            5.0,
+            6.0
+          ],
+          "name": "bracket",
+          "size_mm": [
+            50.0,
+            70.0,
+            50.79999923706055
+          ],
+          "triangles": 2952
+        }
+      ],
+      "scene_solids": 10,
+      "subject": {
+        "color": [
+          0.07323895394802094,
+          0.38005632162094116,
+          0.10048151016235352
+        ],
+        "faces": 6,
+        "id": "#4",
+        "max_mm": [
+          82.0,
+          55.0,
+          20.0
+        ],
+        "min_mm": [
+          72.0,
+          25.0,
+          7.0
+        ],
+        "name": "carriage",
+        "size_mm": [
+          10.0,
+          30.0,
+          13.0
+        ],
+        "triangles": 12
+      },
+      "unresolved": [],
+      "within_mm": 15.0
+    },
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.050875,
+    "resident": false,
+    "scene": "bracket.mesh",
+    "units": "mm"
+  }
+}

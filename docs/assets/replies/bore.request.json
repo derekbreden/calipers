@@ -1,0 +1,5 @@
+{"file": "examples/scenes/tube-collar.mesh", "picks": [
+  {"kind": "solid", "name": "tube-collar-water"},
+  {"kind": "cylinder", "r": 3.34, "axis": [0, 15, 0], "dir": [0, 1, 0], "label": "bore"},
+  {"kind": "view", "az": 200, "el": 20}
+]}

@@ -1,0 +1,33 @@
+{
+  "elapsed_ms": 1.077917,
+  "ok": true,
+  "result": {
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        120.0,
+        80.0,
+        59.79999923706055
+      ]
+    ],
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "features": 0,
+    "file_units": "mm",
+    "file_up": "z",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.055292,
+    "meta": {
+      "src": "9d71d137d0e3fcb764f91518a141b3229aac15771f4517dda456517b4a3b6d03"
+    },
+    "resident": false,
+    "scene": "bracket.mesh",
+    "solids": 10,
+    "triangles": 11076,
+    "units": "mm"
+  }
+}

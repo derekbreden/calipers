@@ -1,0 +1,27 @@
+[workspace]
+members = ["crates/scene", "crates/io", "crates/manifold", "crates/query", "crates/pick", "crates/render", "crates/cli", "crates/wasm"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.89"
+repository = "https://github.com/derekbreden/calipers"
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+clap = { version = "4", features = ["derive"] }
+parry3d-f64 = { version = "0.25.1", features = ["enhanced-determinism"] }
+calipers-scene = { path = "crates/scene" }
+calipers-io = { path = "crates/io" }
+calipers-manifold = { path = "crates/manifold" }
+calipers-query = { path = "crates/query" }
+calipers-pick = { path = "crates/pick" }
+calipers-render = { path = "crates/render" }
+
+[profile.release]
+debug = 0

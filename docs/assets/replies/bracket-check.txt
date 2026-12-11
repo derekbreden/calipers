@@ -1,0 +1,6 @@
+PASS     motor clears the cover by 1.5 mm                 2.000 mm (min 1.5)
+PASS     carriage rides 1 mm above the plate              1.000 mm (min 1.0)
+FAIL     no part cuts into another                        base_plate ∩ limit_switch 40.000 mm³ (max 0.001), 1 of 13 pairs
+FAIL     carriage can travel 12.5 mm toward the bracket   carriage ∩ bracket 195.000 mm³ (max 0.0), 1 of 2 pairs
+UNKNOWN  the encoder clears the motor                     no solid matches "encoder"; use calipers where to list names
+2 passed, 2 failed, 1 unknown · scene bracket.mesh 66d5a7e74fdd · exit 1

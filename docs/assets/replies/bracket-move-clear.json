@@ -1,0 +1,40 @@
+{
+  "elapsed_ms": 2.5799999999999996,
+  "ok": true,
+  "result": {
+    "data": {
+      "bounds_mm": [
+        [
+          60.099999999999994,
+          25.0,
+          7.0
+        ],
+        [
+          70.1,
+          55.0,
+          20.0
+        ]
+      ],
+      "complete": true,
+      "min_volume_mm3": 1e-6,
+      "overlaps": [],
+      "part": {
+        "id": "#4",
+        "name": "carriage"
+      },
+      "translation_mm": [
+        -11.9,
+        0.0,
+        0.0
+      ],
+      "unknown": []
+    },
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 0.9859999999999999,
+    "resident": false,
+    "scene": "bracket.mesh",
+    "units": "mm"
+  }
+}

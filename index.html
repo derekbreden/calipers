@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calipers</title>
+<meta name="description" content="Geometry instruments for coding agents: measure, look at, point into and check any CAD export.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Martian+Mono:wdth,wght@75..112.5,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs/site.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="calipers">
+      <svg viewBox="0 0 30 20" aria-hidden="true"><path d="M0 1h30v4H14v13l-4-4V5H4v9l-4 4z" fill="currentColor"/><path d="M17 8h9v2h-9z" fill="#d8481f"/></svg>
+      calipers
+    </a>
+    <nav aria-label="Sections">
+      <a href="#measure">Measure</a>
+      <a href="#look">Look</a>
+      <a href="#point">Point</a>
+      <a href="#check">Check</a>
+      <a href="#anycad">Any CAD</a>
+      <a href="#switching">Switching</a>
+      <a href="#start">Start</a>
+      <a class="repo" href="https://github.com/derekbreden/calipers">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Your agent can&rsquo;t see the part. It can <em>measure</em> it.</h1>
+      <p class="lede">calipers gives a coding agent four instruments for any CAD export: measure, look, point and check. One binary and one MCP server, whatever kernel made the file.</p>
+      <div class="install">
+        <div class="cmd"><code>cargo install --git https://github.com/derekbreden/calipers calipers</code><button type="button">Copy</button></div>
+        <p class="fine">Rust, CMake and a C++ compiler. Runs on your machine; nothing is uploaded.</p>
+      </div>
+    </div>
+
+    <div class="bench" id="bench">
+      <div class="bench-view">
+        <calipers-viewer id="bench-viewer" src="examples/bracket/bracket.mesh" theme="dark" view="-58,22"></calipers-viewer>
+      </div>
+      <div class="bench-ask">
+        <div class="lcd" aria-live="polite">
+          <span class="what" id="bench-what">GAP motor &rarr; cover</span>
+          <div class="row"><span class="digits" id="bench-digits">2.000</span><span class="unit" id="bench-unit">mm</span></div>
+        </div>
+        <div class="bench-how">
+          <p class="bench-cmd"><code id="bench-cmd">calipers gap motor cover</code></p>
+          <p class="fine" id="bench-note">Click any two parts. The answer is computed in this page by the same Rust that answers on the command line.</p>
+        </div>
+      </div>
+      <div class="bench-reply">
+        <pre id="bench-reply">{
+ "a": {
+  "id": "#2",
+  "name": "motor"
+ },
+ "b": {
+  "id": "#3",
+  "name": "cover"
+ },
+ "gap": {
+  "clearance_mm": 1.999999999999993,
+  "intersection_volume_mm3": 0.0,
+  "point_a": [
+   35.000001757925105,
+   40.00000246109514,
+   54.799999237060554
+  ],
+  "point_b": [
+   35.0000017579251,
+   40.000002461095136,
+   56.79999923706055
+  ],
+  "surface_distance_mm": 1.999999999999993,
+  "surface_only": false,
+  "unknown": [],
+  "volume_error": null
+ }
+}</pre>
+        <p class="fine bench-file" id="bench-file">A ten-part bracket drawn in CadQuery. The script says this gap is 2.00&nbsp;mm.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="measure">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">01 Measure</p>
+        <h2>Ask in millimetres. Get an answer that names the file it read.</h2>
+      </div>
+      <p>An agent reasoning from a screenshot guesses. An agent with calipers asks, and every reply carries the SHA-256 of the file that was measured, so an old number can never pass for a new one.</p>
+    </div>
+
+    <div class="cols">
+      <div class="console">
+        <pre><span class="in">calipers gap motor cover</span>
+{ "gap": { "clearance_mm": <span class="hit">1.999999999999993</span>,
+           "point_a": [35.000, 40.000, 54.800],
+           "point_b": [35.000, 40.000, 56.800],
+           "intersection_volume_mm3": 0.0 },
+  "digest": "66d5a7e74fdd&hellip;", "units": "mm" }
+
+<span class="in">calipers overlap limit_switch base_plate</span>
+{ "volume_mm3": <span class="hit">40.00000953674316</span>, "unknown": [] }
+
+<span class="in">calipers move carriage --by -12.5 0 0</span>
+{ "overlaps": [ { "part": "bracket", "volume_mm3": <span class="hit">195.0</span> } ],
+  "complete": true }
+
+<span class="in">calipers around carriage --within 15</span>
+base_plate 1.000 &middot; limit_switch 10.000 &middot; motor 11.150 &middot; bracket 12.000</pre>
+        <footer>Real replies from this repository&rsquo;s bracket sample, cut down to the fields shown; points rounded to 0.001. Each took 2 to 7 ms, file load included.</footer>
+      </div>
+      <div class="stack">
+        <p>The sample is a ten-part motor bracket drawn in CadQuery, with its key numbers written as constants in the script. calipers was given the exported file and nothing else.</p>
+        <div class="readouts">
+          <div class="lcd"><span class="what">GAP motor &rarr; cover</span><div class="row"><span class="digits">2.000</span><span class="unit">mm</span></div><span class="says">The script says 2.00</span></div>
+          <div class="lcd"><span class="what">GAP carriage &rarr; base_plate</span><div class="row"><span class="digits">1.000</span><span class="unit">mm</span></div><span class="says">The script says 1.00</span></div>
+          <div class="lcd"><span class="what">OVERLAP limit_switch &cap; base_plate</span><div class="row"><span class="digits">40.000</span><span class="unit">mm&sup3;</span></div><span class="says">The script says 40.00</span></div>
+          <div class="lcd"><span class="what">FREE TRAVEL carriage &rarr; bracket</span><div class="row"><span class="digits">12.000</span><span class="unit">mm</span></div><span class="says">The script says 12.00</span></div>
+        </div>
+        <p class="note">Unknown is an answer. A mesh that is not closed has no volume and no solid clearance, and the reply lists it under <code>unknown</code> with the reason. It never returns a number it did not measure.</p>
+      </div>
+    </div>
+
+    <div class="tablewrap" style="margin-top:44px">
+      <table>
+        <thead><tr><th>Question</th><th>What comes back</th></tr></thead>
+        <tbody>
+          <tr><td><code>where [name]</code></td><td>The solids a name matches, with bounds, size, face and triangle counts</td></tr>
+          <tr><td><code>around &lt;part&gt; --within MM</code></td><td>Every solid within a clearance of a part, nearest first</td></tr>
+          <tr><td><code>gap &lt;a&gt; &lt;b&gt;</code></td><td>Surface distance, solid clearance and the two closest points</td></tr>
+          <tr><td><code>overlap &lt;a&gt; &lt;b&gt;</code></td><td>Intersection volume, including one part wholly inside another</td></tr>
+          <tr><td><code>move &lt;part&gt; --by X Y Z</code></td><td>What the part would cut into if it moved there. Nothing moves</td></tr>
+          <tr><td><code>section &lt;part&gt; --normal X Y Z --offset MM</code></td><td>The outline where a plane cuts the part, each segment with its face</td></tr>
+          <tr><td><code>ray --origin X Y Z --direction X Y Z</code></td><td>The first surface along a line: distance, point, normal, solid and face</td></tr>
+          <tr><td><code>features [name]</code></td><td>Named construction features and what made them, when the file records them</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="look">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">02 Look</p>
+        <h2>A labelled picture in a fraction of a second, with no browser.</h2>
+      </div>
+      <p>An agent will judge geometry from pictures whether you plan for it or not, so the pictures should carry names, a scale and a grid it can read. calipers draws on the GPU from a resident process. The 737-solid machine below took 1.8 seconds for its first picture and 82 milliseconds for the next.</p>
+    </div>
+
+    <div class="figs">
+      <figure class="wide">
+        <img src="docs/assets/machine-xray.jpg" width="1600" height="1200" alt="A kitchen appliance drawn in x-ray: hundreds of translucent parts, with the compressor at the lower left solid amber." loading="lazy">
+        <figcaption><b>Fig. 1</b> The whole machine with the compressor in amber and everything else in x-ray: 737 solids, 9,008,708 triangles.<br><code>calipers render xray.png --highlight 'compressor*' --xray '*'</code></figcaption>
+      </figure>
+      <figure>
+        <img src="docs/assets/machine-section.jpg" width="1600" height="1200" alt="The same appliance cut in half, showing a tank, a coil, pumps and a hopper, with every cut face filled flat." loading="lazy">
+        <figcaption><b>Fig. 2</b> A section through the same scene, cut faces filled flat. 38&nbsp;ms once the scene is warm.<br><code>calipers render cut.png --section 0,240,180:1,0,0</code></figcaption>
+      </figure>
+      <figure>
+        <img src="docs/assets/bracket-near.jpg" width="1400" height="1100" alt="A small block in amber with its neighbours labelled, a numbered millimetre grid on the floor and a legend listing each neighbour's distance." loading="lazy">
+        <figcaption><b>Fig. 3</b> A part and its neighbourhood: neighbours ranked by distance, callouts, a numbered millimetre grid and a scale bar.<br><code>calipers render near.png --near carriage --within 15</code></figcaption>
+      </figure>
+    </div>
+
+    <div class="cols" style="margin-top:44px">
+      <div class="readouts">
+        <div class="lcd"><span class="what">FIRST PICTURE whole machine</span><div class="row"><span class="digits">1780</span><span class="unit">ms</span></div><span class="says">Includes loading 9 million triangles</span></div>
+        <div class="lcd"><span class="what">NEXT PICTURE same scene</span><div class="row"><span class="digits">82</span><span class="unit">ms</span></div><span class="says">Fig. 1 again, 1600 &times; 1200</span></div>
+        <div class="lcd"><span class="what">SECTION same scene</span><div class="row"><span class="digits">38</span><span class="unit">ms</span></div><span class="says">Fig. 2</span></div>
+      </div>
+      <div class="stack">
+        <p>There is no browser, no display server and no screenshot of a viewer in this path. A job names bodies by glob and gives each set a role: solid, x-ray, ghost edges, highlighted or hidden. A frame can carry a legend that writes out its own camera, so the agent that asked for it can say exactly what it is looking at.</p>
+        <p class="fine">Measured on an 8&nbsp;GB Apple M3 through the resident process, which held about 800&nbsp;MB with the whole machine drawn and exits after 15 idle minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="point">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">03 Point</p>
+        <h2>You click a face. The agent gets that face.</h2>
+      </div>
+      <p>&ldquo;The hole on the left, no, the other one&rdquo; is how people and agents lose an afternoon. A pick is a few lines of text that name exact geometry. The viewer writes it when you click; the agent reads it against the file.</p>
+    </div>
+
+    <div class="cols">
+      <div class="stack">
+        <div class="frame">
+          <calipers-viewer id="point-viewer" src="examples/scenes/tube-collar.mesh" mode="pick" theme="dark" view="200,20" file="examples/scenes/tube-collar.mesh"
+            find="solid: tube-collar-water&#10;bore: cylinder &middot; r=3.340 &middot; axis x=0.000 y=15.000 z=0.000 &middot; dir x=0.000 y=1.000 z=0.000"></calipers-viewer>
+        </div>
+        <p class="fine">A printed tube collar from the soda machine. Its file records which line of its recipe made each face. Click any face or edge.</p>
+      </div>
+      <div class="stack" id="point">
+        <h3>What the click wrote</h3>
+        <div class="console"><pre id="point-text" class="wrap">file: examples/scenes/tube-collar.mesh
+solid: tube-collar-water
+bore: cylinder &middot; r=3.340 &middot; axis x=0.000 y=15.000 z=0.000 &middot; dir x=0.000 y=1.000 z=0.000</pre>
+        <footer>After a click this text is on your clipboard. Paste it into any chat.</footer></div>
+        <h3>What the file says made it</h3>
+        <div class="console"><pre id="point-says" class="wrap">solid    tube-collar-water
+face     12
+made by  cylinder at hardware/printed-parts/faucet/tube-collar/tube_collar.rs:64
+         through cut at hardware/printed-parts/faucet/tube-collar/tube_collar.rs:64</pre>
+        <footer>Read from the file in your browser. A file without source records says so.</footer></div>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:44px">
+      <div class="stack">
+        <h3>The agent reads the same text</h3>
+        <div class="console"><pre><span class="in">calipers pick read pick.txt</span>
+line 3 &middot; bore: cylinder &middot; r=3.340 &middot; axis x=0.000 y=15.000 z=0.000 &middot; dir x=0.000 y=1.000 z=0.000
+  drawn   cylinder r=3.340 &middot; deviation 0.000 &middot; from -15.000 to 15.000 along dir
+          256 triangles &middot; <span class="hit">tube-collar-water face 12</span>
+          {"op":"cylinder","src":"&hellip;/tube-collar/<span class="hit">tube_collar.rs:64</span>",
+           "via":{"op":"cut","src":"&hellip;/tube-collar/tube_collar.rs:64"}}</pre>
+        <footer>Line 64 of that recipe is the cut that bores the collar: <code>let blank = stock.cut(&amp;Solid::cylinder(V3::ZERO, V3::Y, collar::bore(station) / 2.0, length)?)?;</code></footer></div>
+        <p>The reader locates the pick on the exported triangles, says how far off the surface it is, and refuses a line it does not understand. A point that lies on nothing is reported as on nothing.</p>
+      </div>
+      <div class="stack">
+        <h3>And points back</h3>
+        <p>An agent composes a pick and turns it into a link. Opening it lights the spot, turns the camera to it and x-rays whatever stands in front.</p>
+        <div class="console"><pre><span class="in">calipers pick link rim.txt --base https://derekbreden.github.io/calipers/viewer/demo.html</span>
+https://derekbreden.github.io/calipers/viewer/demo.html?find=solid%3A%20tube-collar-water%0Aedge%3A%20circle%20%E2%8C%806.680&hellip;</pre></div>
+        <p><button type="button" class="act" id="point-find" data-find="solid: tube-collar-water&#10;edge: circle &#8960;6.680 &middot; center x=0.000 y=0.000 z=0.000 &middot; circumference 20.984 &middot; axis x=0.000 y=1.000 z=0.000">Light the rim the agent chose</button> <button type="button" class="act quiet" id="point-reset">Back to the bore</button></p>
+        <p class="fine">The grammar is twelve line kinds, three decimals, millimetres. It is written down in <a href="https://github.com/derekbreden/calipers/blob/main/crates/pick/GRAMMAR.md">GRAMMAR.md</a>, and the viewer and the reader are tested against one shared fixture.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="check">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">04 Check</p>
+        <h2>Write down what must stay true.</h2>
+      </div>
+      <p>A measurement you care about becomes a rule in a text file. <code>calipers check</code> runs every rule against the current export. Exit 0 means every rule ran and passed. A rule that could not be evaluated is its own exit code, never a pass.</p>
+    </div>
+
+    <div class="cols">
+      <div class="stack">
+        <div class="console"><pre><span class="dim"># calipers.rules.toml</span>
+[[rule]]
+name = "motor clears the cover by 1.5 mm"
+gap  = ["motor", "cover"]
+min  = 1.5
+
+[[rule]]
+name = "carriage rides 1 mm above the plate"
+gap  = ["carriage", "base_plate"]
+min  = 1.0
+
+[[rule]]
+name    = "no part cuts into another"
+overlap = ["*", "*"]
+max     = 0.001
+
+[[rule]]
+name    = "carriage can travel 12.5 mm toward the bracket"
+move    = "carriage"
+by      = [-12.5, 0.0, 0.0]
+steps   = 25
+against = "*"
+max     = 0.0
+
+[[rule]]
+name = "the encoder clears the motor"
+gap  = ["encoder", "motor"]
+min  = 1.0</pre>
+        <footer>The rules beside the bracket sample. A rule names parts by the same selectors the questions use; <code>*</code> means every pair whose boxes touch.</footer></div>
+      </div>
+      <div class="stack">
+        <div class="console"><pre><span class="in">calipers check --text</span>
+<span class="ok">PASS</span>     motor clears the cover by 1.5 mm
+         2.000 mm (min 1.5)
+<span class="ok">PASS</span>     carriage rides 1 mm above the plate
+         1.000 mm (min 1.0)
+<span class="bad">FAIL</span>     no part cuts into another
+         base_plate &cap; limit_switch 40.000 mm&sup3; (max 0.001), 1 of 13 pairs
+<span class="bad">FAIL</span>     carriage can travel 12.5 mm toward the bracket
+         carriage &cap; bracket 195.000 mm&sup3; (max 0.0), 1 of 2 pairs
+<span class="unk">UNKNOWN</span>  the encoder clears the motor
+         no solid matches "encoder"; use calipers where to list names
+2 passed, 2 failed, 1 unknown &middot; scene bracket.mesh 66d5a7e74fdd
+exit 1</pre>
+        <footer>Real output, re-wrapped to fit. Both failures are designed into the sample: the switch is sunk 0.4&nbsp;mm into the plate, and the carriage has 12.0&nbsp;mm of travel.</footer></div>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>Exit</th><th>Means</th></tr></thead>
+            <tbody>
+              <tr><td><span class="verdict pass">0</span></td><td>Every rule ran and passed</td></tr>
+              <tr><td><span class="verdict fail">1</span></td><td>A rule failed</td></tr>
+              <tr><td><span class="verdict unknown">2</span></td><td>The rules file or the scene could not be read</td></tr>
+              <tr><td><span class="verdict unknown">3</span></td><td>No rule failed, but one could not be measured: a name matched nothing, or a mesh is not closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="figs" style="margin-top:44px">
+      <figure>
+        <img src="docs/assets/check/03-no-part-cuts-into-another.jpg" width="1400" height="1100" alt="A plate and a small block drawn solid and labelled, everything else as faint edges, with the rule and the measured 40 cubic millimetres in the legend." loading="lazy">
+        <figcaption><b>Fig. 4</b> <code>--pictures</code> draws each failed rule: the two parts solid and named, the rest as edges, the measured value and the rule in the legend.</figcaption>
+      </figure>
+      <figure>
+        <img src="docs/assets/check/04-carriage-can-travel-12-5-mm-toward-the-bracket.jpg" width="1400" height="1100" alt="A bracket and a block drawn solid and labelled, with the rule about 12.5 millimetres of travel and 195 cubic millimetres in the legend." loading="lazy">
+        <figcaption><b>Fig. 5</b> The travel rule that failed. A pull request that breaks a rule can carry its own evidence.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="anycad">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">05 Any CAD</p>
+        <h2>One answer, whatever wrote the file.</h2>
+      </div>
+      <p>calipers does not model anything. It reads what your CAD exports, so it works beside CadQuery, build123d, OpenSCAD, Onshape, Fusion or a kernel of your own, and it has no opinion about which you use.</p>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>The same bracket as</th><th>Written by</th><th>How calipers read it</th><th class="num">motor &rarr; cover</th><th class="num">Time</th></tr></thead>
+        <tbody>
+          <tr><td><code>bracket.step</code></td><td>CadQuery 2.7 on OpenCascade 7.8</td><td>OpenCascade compiled to WebAssembly, meshed to 0.01&nbsp;mm</td><td class="num">2.000 mm</td><td class="num">1,242 ms</td></tr>
+          <tr><td><code>bracket.3mf</code></td><td>CadQuery</td><td>In the millimetres the file declares</td><td class="num">2.000 mm</td><td class="num">7 ms</td></tr>
+          <tr><td><code>bracket.glb</code></td><td>CadQuery</td><td>With <code>--units mm</code></td><td class="num">2.000 mm</td><td class="num">2 ms</td></tr>
+          <tr><td><code>bracket.mesh</code></td><td>calipers</td><td>Its own flat scene file</td><td class="num">2.000 mm</td><td class="num">2 ms</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cols" style="margin-top:36px">
+      <div class="stack">
+        <p>All four hold the same ten solids, 11,076 triangles and a 120 &times; 80 &times; 59.8&nbsp;mm box, and every one answers <code>gap motor cover</code> with 1.999999999999993.</p>
+        <p class="note">The glTF standard says metres. CadQuery writes millimetres into it. Read as the standard says, that file is a 120-metre bracket and the same gap comes back as 1999.9999999999927&nbsp;mm. calipers follows the standard, prints the unit it assumed in every reply, and takes <code>--units mm</code>.</p>
+      </div>
+      <div class="stack">
+        <p>It reads STEP, glTF and GLB, 3MF, STL, OBJ and its own scene file, and writes GLB and the scene file. Parts keep the names the file gives them. A STEP or a CadQuery GLB also keeps its CAD faces, so edges and picks follow real faces. An STL is one shell named after its file: no faces, no names, and still measurable.</p>
+        <p>A file it does not fully understand is an error that names the construct. It never measures half a file.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">06 Where it comes from</p>
+        <h2>The instruments behind a 737-solid kitchen appliance.</h2>
+      </div>
+      <p>calipers was lifted out of the repository that designs the <a href="https://homesodamachine.com">Home Soda Machine</a>, where agents have used these instruments daily to place, fit and print every part. The code here is that code, with the machine taken out.</p>
+    </div>
+
+    <div class="cols">
+      <div class="readouts">
+        <div class="lcd"><span class="what">SOLIDS in the machine scene</span><div class="row"><span class="digits">737</span></div></div>
+        <div class="lcd"><span class="what">TRIANGLES</span><div class="row"><span class="digits">9008708</span></div></div>
+        <div class="lcd"><span class="what">FIRST ANSWER two solids of 737</span><div class="row"><span class="digits">6.2</span><span class="unit">ms</span></div><span class="says">Only the solids a question names are decoded</span></div>
+        <div class="lcd"><span class="what">SAME QUESTION AGAIN</span><div class="row"><span class="digits">0.1</span><span class="unit">ms</span></div></div>
+      </div>
+      <div class="stack">
+        <p>Twenty-eight questions were put to the original tool and to calipers on today&rsquo;s exports of the machine and its faucet. Twenty-seven replies agree to nine decimal places; the other differs only in a sentence that was reworded.</p>
+        <p>Six of them are below, and these six match digit for digit. The scene digest calipers prints is the one the original prints.</p>
+      </div>
+    </div>
+
+    <div class="tablewrap" style="margin-top:36px">
+      <table>
+        <thead><tr><th>Question</th><th>Both tools answered</th></tr></thead>
+        <tbody>
+          <tr><td><code>gap compressor/1 condenser+fan</code></td><td>7.6004486083984375 mm</td></tr>
+          <tr><td><code>overlap '#6' '#7'</code></td><td>5.570562250971622 mm&sup3;</td></tr>
+          <tr><td><code>where tee-y-a</code></td><td>30.597 &times; 16.479 &times; 42.500 mm, 2,284 triangles</td></tr>
+          <tr><td><code>section tee-y-a --normal 0 0 1 --offset 250</code></td><td>132 segments, point for point</td></tr>
+          <tr><td><code>ray --origin 0 240 1000 --direction 0 0 -1</code></td><td>639.0 mm to z 361.0, face 2, with its source line</td></tr>
+          <tr><td><code>-s faucet where shell</code></td><td>shell_base, shell_tip</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cols" style="margin-top:48px">
+      <div class="stack">
+        <h3>One rule, run on the faucet as it is exported today</h3>
+        <p>&ldquo;No part cuts into another by more than 1&nbsp;mm&sup3;.&rdquo; calipers checked the 142 pairs whose boxes touch in 1.3 seconds and found nine.</p>
+        <p>By their names, three are inserts pressed into the shell and two squeeze an O-ring, which a rules file would allow. That leaves the lever in the faucet body, the soda tube crossing the drain tube, and each flavor tube crossing the display. calipers cannot say which of those you meant. It can make sure a tenth never arrives unnoticed.</p>
+      </div>
+      <div class="console"><pre><span class="in">calipers check faucet.rules.toml --text</span>
+<span class="bad">FAIL</span>     no part cuts into another by more than 1 mm&sup3;
+         westbrass &cap; lever 123.325 mm&sup3; (max 1.0)
+         9 of 142 pairs
+
+westbrass &cap; lever                        123.325
+westbrass &cap; tpu_o_ring                   109.782
+soda_faucet_tube &cap; tpu_o_ring             64.499
+soda_umbilical_tube &cap; drain_tube          60.041
+shell_base &cap; base_insert_1                23.091
+shell_base &cap; base_insert_2                23.091
+shell_base &cap; base_insert_3                23.091
+flavor_tube_pos_x &cap; faucet_display        12.253
+flavor_tube_neg_x &cap; faucet_display        12.253</pre>
+      <footer>The first four lines are the command&rsquo;s text output, re-wrapped. The nine pairs are the <code>worst_pairs</code> of its JSON reply, volumes in mm&sup3;.</footer></div>
+    </div>
+  </div>
+</section>
+
+<section id="switching">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">07 If you already built your own</p>
+        <h2>What switching costs, and what it buys.</h2>
+      </div>
+      <p>This part is written for one reader: the owner of the Home Soda Machine repository, which already has a query daemon, a renderer and a viewer that know its scene file. Everyone else with a home-grown version can read it as their own.</p>
+    </div>
+
+    <div class="ledger">
+      <div class="costs">
+        <h3>What it costs you</h3>
+        <ol>
+          <li><b>Your scene file becomes a public format.</b><span>calipers reads <code>.step.mesh</code> versions 2, 3 and 4 exactly as your build writes them, so nothing changes on day one. After that the format is versioned in the open. A new field is a new version with a reader in a release, not an edit in one commit.</span></li>
+          <li><b>Sixty-five mentions change their name.</b><span><code>hsm gap</code> becomes <code>calipers gap</code> and <code>hsm_gap</code> becomes <code>calipers_gap</code>. Twenty-two instruction and document files in your repository use the old commands, and agents will keep reaching for them until those files change.</span></li>
+          <li><b>One resident process becomes two.</b><span>Today one daemon builds parts and answers questions. calipers answers questions and draws pictures. Builds stay where they are.</span></li>
+          <li><b>The viewer&rsquo;s picking code is replaced, not wrapped.</b><span>About 4,000 lines in eleven files of your site find edges, faces and picks. The component takes their place. It does not read your shared version 4 scenes yet, so today it shows parts and assemblies up to the faucet, not the whole machine, and it has no section view.</span></li>
+          <li><b>Vendor parts get new triangles, once.</b><span>If calipers reads your vendor STEP files, they are meshed by a different tessellator at 0.01&nbsp;mm. Their digests change once, and everything built from them rebuilds once.</span></li>
+          <li><b>You wait for a release.</b><span>A fix to a question lands in calipers, then in the version you pin. In one repository that was one commit.</span></li>
+        </ol>
+      </div>
+      <div class="buys">
+        <h3>What it buys you</h3>
+        <ol>
+          <li><b>Your clash checks come back.</b><span>Your own layout notes say the machine&rsquo;s clash checks are off during the Rust conversion. <code>calipers check</code> runs them from a text file against the exported scene, whichever kernel wrote it.</span></li>
+          <li><b>One reader where there are three.</b><span>The query code, the renderer and the web viewer each decode the scene file on their own today. 9,750 lines of query, render, pick and daemon code leave your workspace, and what replaces them is tested against other kernels&rsquo; files as well as yours.</span></li>
+          <li><b>A vendor STEP answers questions the minute it is downloaded.</b><span><code>calipers -s regulator.step where</code>, with no build step and no Python environment. It needs Node and takes a second or two per file.</span></li>
+          <li><b>The same instruments in every repository.</b><span>The card table and the next machine start with measurement on their first day, not after their own tooling exists.</span></li>
+          <li><b>Questions stop restarting when the product rebuilds.</b><span>Your daemon is tied to the workspace build, so an open agent session can hold a stale one. calipers restarts when calipers changes.</span></li>
+          <li><b>Picking on any page with one tag.</b><span><code>&lt;calipers-viewer src="scene.mesh"&gt;</code> brings the model, the picks and the links to a guide, a change note or another project&rsquo;s site.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:48px">
+      <div class="stack">
+        <h3>The same questions, under a new name</h3>
+        <p>One file at the root of your repository names the scenes. After that every question you ask today has the same shape.</p>
+      </div>
+      <div class="console"><pre class="wrap"><span class="dim"># calipers.toml</span>
+scene = "machine"
+
+[scenes]
+machine = "hardware/manifold-layout/enclosure-assembly.step.mesh"
+faucet = "hardware/faucet-layout/faucet-assembly.step.mesh"
+enclosure = "hardware/printed-parts/enclosure/enclosure/enclosure.step.mesh"</pre></div>
+    </div>
+    <div class="tablewrap" style="margin-top:28px">
+      <table>
+        <thead><tr><th>You run today</th><th>You would run</th></tr></thead>
+        <tbody>
+          <tr><td><code>hsm where tee-y-a</code></td><td><code>calipers where tee-y-a</code></td></tr>
+          <tr><td><code>hsm gap compressor/1 condenser+fan</code></td><td><code>calipers gap compressor/1 condenser+fan</code></td></tr>
+          <tr><td><code>hsm --scene faucet where shell</code></td><td><code>calipers -s faucet where shell</code></td></tr>
+          <tr><td><code>hsm move pump-a-head --by 0 0 -10</code></td><td><code>calipers move pump-a-head --by 0 0 -10</code></td></tr>
+          <tr><td><code>hsm render &hellip; out.png --highlight valve-v-a --xray '*'</code></td><td><code>calipers render out.png --highlight valve-v-a --xray '*'</code></td></tr>
+          <tr><td><code>hsm-pick read pick.txt</code></td><td><code>calipers pick read pick.txt</code></td></tr>
+          <tr><td>nothing</td><td><code>calipers check</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note" style="margin-top:36px">The switch does not change an answer. Section 06 above puts 28 of your questions to both tools on today&rsquo;s exports, and the numbers agree to nine decimal places.</p>
+
+    <h3 style="margin-top:56px">The order to do it in</h3>
+    <ol class="steps">
+      <li><b>Add the file.</b><span>Commit <code>calipers.toml</code>. Both tools now answer side by side on the same exports. Nothing else changes.</span></li>
+      <li><b>Turn the checks on.</b><span>Write <code>calipers.rules.toml</code> from what your checks panel shows. This is new ground, so nothing breaks.</span></li>
+      <li><b>Move the agents.</b><span>Swap the MCP entry and rename the commands in the 22 files. From here agents use one tool.</span></li>
+      <li><b>Delete.</b><span>Remove the query, render and pick crates and the two extra decoders. The build engine keeps its daemon.</span></li>
+      <li><b>Swap the picking.</b><span>Replace the viewer&rsquo;s picking files with the component once it does everything they do.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">08 Start</p>
+        <h2>Three commands to a first measurement.</h2>
+      </div>
+      <p>Build it, point it at a file your CAD already exports, and ask.</p>
+    </div>
+
+    <div class="cols">
+      <div class="stack">
+        <div class="console"><pre><span class="in">cargo install --git https://github.com/derekbreden/calipers calipers</span>
+<span class="in">calipers -s your-assembly.glb where</span>
+<span class="in">calipers -s your-assembly.glb render look.png --look</span></pre>
+        <footer>Needs Rust 1.89 or newer, CMake and a C++17 compiler. STEP also needs Node 18 or newer and this repository&rsquo;s <code>step/</code> folder, named in <code>CALIPERS_STEP_HELPER</code>.</footer></div>
+        <p>Name your scenes once in <code>calipers.toml</code> at the root of the project and every command after that is short.</p>
+        <div class="console"><pre><span class="dim"># calipers.toml</span>
+scene = "assembly"
+
+[scenes]
+assembly = "out/assembly.glb"
+enclosure = "out/enclosure.glb"</pre></div>
+      </div>
+      <div class="stack">
+        <h3>Hand it to your agent</h3>
+        <p><code>calipers mcp</code> serves the same questions as tools. One resident process answers every session on the machine, so ten agents share one copy of the geometry.</p>
+        <div class="console"><pre class="wrap"><span class="dim"># Claude Code: .mcp.json</span>
+{ "mcpServers": { "calipers": { "command": "calipers", "args": ["mcp"] } } }
+
+<span class="dim"># Codex: ~/.codex/config.toml</span>
+[mcp_servers.calipers]
+command = "calipers"
+args = ["mcp"]
+
+<span class="dim"># OpenCode: opencode.jsonc</span>
+"mcp": { "calipers": { "type": "local", "command": ["calipers", "mcp"] } }</pre></div>
+        <p class="fine">Tools: <code>calipers_where</code>, <code>calipers_around</code>, <code>calipers_features</code>, <code>calipers_gap</code>, <code>calipers_overlap</code>, <code>calipers_move</code>, <code>calipers_section</code>, <code>calipers_ray</code> and <code>calipers_render</code>. Each takes an optional scene, so one server answers for every checkout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="tag">09 Limits</p>
+        <h2>What calipers will not tell you.</h2>
+      </div>
+      <p>An instrument is only useful if you know where it stops.</p>
+    </div>
+
+    <div class="cols three">
+      <div><h3>It measures triangles</h3><p>An answer is as good as the export&rsquo;s tessellation. A cylinder exported at 0.01&nbsp;mm chord error is measured to about that. calipers never recovers the true surface.</p></div>
+      <div><h3>It does not know intent</h3><p>A press fit and a mistake both read as overlap. The rules file is where you say which is which.</p></div>
+      <div><h3>Volumes are floating point</h3><p>Overlap volumes come from mesh booleans. Below about a millionth of a cubic millimetre a volume is contact residue, and a solid that is not closed has no volume: the reply says unknown.</p></div>
+      <div><h3>A move is tested where it ends</h3><p><code>move</code> tries the end position, and a rule can ask for steps along the way. Neither is a swept volume, so a part that passes clean through a thin wall between steps is missed.</p></div>
+      <div><h3>Whole-scene questions load the whole scene</h3><p>A question that names its parts decodes only those parts. <code>around</code>, a move against everything and a picture need all of it: about a second and 700&nbsp;MB for nine million triangles, once per export.</p></div>
+      <div><h3>It does not model or repair</h3><p>No fillets, no booleans you can keep, no healing of open meshes. calipers reads; your CAD writes.</p></div>
+      <div><h3>Names and source lines come from the producer</h3><p>calipers passes through the face ranges, feature names and source records a file carries. From a bare STL you get one unnamed solid, edges by crease angle, and no line of code.</p></div>
+      <div><h3>The browser viewer stops at mid-size scenes</h3><p>It has shown the 22&nbsp;MB, 848,000-triangle faucet. It does not read shared scenes with instanced parts yet, and it has no section view.</p></div>
+      <div><h3>It has run on one platform</h3><p>Built and tested on macOS with Apple silicon. The renderer has a Vulkan path for Linux that has not been run. STEP goes through OpenCascade&rsquo;s WebAssembly build and needs Node.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <dl class="titleblock">
+      <div><span class="k">TITLE</span><span class="v">calipers: geometry instruments for coding agents</span></div>
+      <div><span class="k">VERSION</span><span class="v">0.1.0</span></div>
+      <div><span class="k">UNITS</span><span class="v">mm, +Z up</span></div>
+      <div><span class="k">LICENCE</span><span class="v">MIT</span></div>
+      <div><span class="k">FIGURES</span><span class="v">Every picture and reply on this sheet is the output of <a href="https://github.com/derekbreden/calipers/blob/main/scripts/page-assets.sh">scripts/page-assets.sh</a></span></div>
+      <div><span class="k">SOURCE</span><span class="v"><a href="https://github.com/derekbreden/calipers">derekbreden/calipers</a></span></div>
+      <div><span class="k">LIFTED FROM</span><span class="v"><a href="https://github.com/derekbreden/homesodamachine">homesodamachine</a></span></div>
+      <div><span class="k">TESTS</span><span class="v">236 passing: 124 Rust, 112 JavaScript</span></div>
+    </dl>
+  </div>
+</footer>
+
+</main>
+<script type="module" src="viewer/calipers-viewer.js"></script>
+<script type="module" src="docs/site.js"></script>
+</body>
+</html>

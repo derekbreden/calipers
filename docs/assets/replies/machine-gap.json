@@ -1,0 +1,41 @@
+{
+  "elapsed_ms": 4.999709,
+  "ok": true,
+  "result": {
+    "data": {
+      "a": {
+        "id": "#0",
+        "name": "compressor/1"
+      },
+      "b": {
+        "id": "#2",
+        "name": "condenser+fan"
+      },
+      "gap": {
+        "clearance_mm": 7.6004486083984375,
+        "intersection_volume_mm3": 0.0,
+        "point_a": [
+          33.89955139160156,
+          101.1416015625,
+          14.999999999999998
+        ],
+        "point_b": [
+          41.5,
+          101.14160156249999,
+          14.999999999999998
+        ],
+        "surface_distance_mm": 7.6004486083984375,
+        "surface_only": false,
+        "unknown": [],
+        "volume_error": null
+      }
+    },
+    "digest": "558686fafc40a8fbad36d86a0106cf8b56e42a8502aa537340fb53b833ec9d8b",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 3.7065829999999997,
+    "resident": false,
+    "scene": "hardware/manifold-layout/enclosure-assembly.step.mesh",
+    "units": "mm"
+  }
+}

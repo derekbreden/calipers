@@ -1,0 +1,46 @@
+{
+  "elapsed_ms": 3.320792,
+  "ok": true,
+  "result": {
+    "data": {
+      "parts": [
+        {
+          "color": [
+            0.013411749,
+            0.013411749,
+            0.017389102
+          ],
+          "faces": 25,
+          "id": "#11",
+          "max_mm": [
+            30.597434997558594,
+            174.479736328125,
+            273.17498779296875
+          ],
+          "min_mm": [
+            -3.8146970382513246e-7,
+            158.000244140625,
+            230.6750030517578
+          ],
+          "name": "tee-y-a",
+          "size_mm": [
+            30.597435379028298,
+            16.4794921875,
+            42.49998474121094
+          ],
+          "triangles": 2284
+        }
+      ],
+      "scene_solids": 737,
+      "scene_triangles": null,
+      "selected_triangles": 2284
+    },
+    "digest": "558686fafc40a8fbad36d86a0106cf8b56e42a8502aa537340fb53b833ec9d8b",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 3.269583,
+    "resident": false,
+    "scene": "hardware/manifold-layout/enclosure-assembly.step.mesh",
+    "units": "mm"
+  }
+}

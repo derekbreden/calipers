@@ -1,0 +1,1 @@
+https://derekbreden.github.io/calipers/viewer/demo.html?find=file%3A%20examples%2Fscenes%2Ftube-collar.mesh%0Asolid%3A%20tube-collar-water%0Abore%3A%20cylinder%20%C2%B7%20r%3D3.340%20%C2%B7%20axis%20x%3D0.000%20y%3D15.000%20z%3D0.000%20%C2%B7%20dir%20x%3D0.000%20y%3D1.000%20z%3D0.000%0Aview%3A%20az%3D200%20el%3D20

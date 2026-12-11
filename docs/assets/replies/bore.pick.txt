@@ -1,0 +1,4 @@
+file: examples/scenes/tube-collar.mesh
+solid: tube-collar-water
+bore: cylinder · r=3.340 · axis x=0.000 y=15.000 z=0.000 · dir x=0.000 y=1.000 z=0.000
+view: az=200 el=20

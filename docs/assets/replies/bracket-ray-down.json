@@ -1,0 +1,36 @@
+{
+  "elapsed_ms": 2.223375,
+  "ok": true,
+  "result": {
+    "data": {
+      "closest": {
+        "hit": {
+          "distance_mm": 140.20000076293945,
+          "face": 5,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            35.0,
+            40.0,
+            59.79999923706055
+          ],
+          "triangle": 10
+        },
+        "part": {
+          "id": "#3",
+          "name": "cover"
+        }
+      }
+    },
+    "digest": "66d5a7e74fdda12893b99e3af6096cdedc9d2d0f7b4b7625cde99981856bef77",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.043958,
+    "resident": false,
+    "scene": "bracket.mesh",
+    "units": "mm"
+  }
+}

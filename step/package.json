@@ -1,0 +1,14 @@
+{
+  "name": "calipers-step",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reads STEP, IGES and BREP files into the calipers flat scene file.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "calipers-step": "import.mjs" },
+  "scripts": { "test": "node --test tests/" },
+  "dependencies": {
+    "occt-import-js": "0.0.23"
+  }
+}

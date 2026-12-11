@@ -1,0 +1,7 @@
+drawn · payload 8a379f38e98e · 1 solid(s)
+radius 1.000 mm · edge tolerance 0.050 mm
+the text names file: examples/scenes/tube-collar.mesh
+view az=200 el=20
+
+line 3 · bore: cylinder · r=3.340 · axis x=0.000 y=15.000 z=0.000 · dir x=0.000 y=1.000 z=0.000
+  drawn   cylinder r=3.340 · axis x=0.000 y=15.000 z=0.000 · dir x=0.000 y=1.000 z=0.000 · deviation 0.000 · from -15.000 to 15.000 along dir · 256 triangles · tube-collar-water face 12 (256) {"op":"cylinder","src":"hardware/printed-parts/faucet/tube-collar/tube_collar.rs:64","via":{"op":"cut","src":"hardware/printed-parts/faucet/tube-collar/tube_collar.rs:64"}}

@@ -1,0 +1,2 @@
+FAIL     no part cuts into another by more than 1 mm³   westbrass ∩ lever 123.325 mm³ (max 1.0), 9 of 142 pairs
+0 passed, 1 failed, 0 unknown · scene hardware/faucet-layout/faucet-assembly.step.mesh 5c2753af040e · exit 1

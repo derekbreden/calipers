@@ -1,0 +1,84 @@
+{
+  "elapsed_ms": 1031.583208,
+  "ok": true,
+  "result": {
+    "bounds_mm": [
+      [
+        -110.5,
+        2.0,
+        -6.0
+      ],
+      [
+        110.5,
+        483.1274108886719,
+        361.0
+      ]
+    ],
+    "digest": "558686fafc40a8fbad36d86a0106cf8b56e42a8502aa537340fb53b833ec9d8b",
+    "features": 85,
+    "file_units": "mm",
+    "file_up": "z",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1027.833209,
+    "meta": {
+      "iteration": {
+        "complete": true,
+        "stage": "installed"
+      },
+      "source_kind": "scene",
+      "sources": {
+        "hardware/cold-core-layout/cold-core-assembly.step.mesh": "2f4185c462a2ff49c7318f0d75cf2b817ec18fd89db5f1c1eff16e7c80123a4b",
+        "hardware/manifold-layout/manifold-layout.step.mesh": "bab8b49406c2fc510d46d51e99acfcc8bd70c6e1608564d3e03e6dbd0f4dafbe",
+        "hardware/printed-parts/cold-core/foam-cap/pump-snap-cap.step.mesh": "555072d86e0b11c7b54ab232f36908112bc5978baf4a68918adea9f8c6aa4deb",
+        "hardware/printed-parts/electronics/pcba-tray/pcba-board.step.mesh": "4ffc48d3849da295ad068f32cf1c8f11f559da08fd2ede2bf4f9655623211453",
+        "hardware/printed-parts/enclosure/display-cover/display-cover-fasteners.step.mesh": "fe4a053c6ea28c42d81ae8b12ae681daa3d8eaf9528554857fdb97f025f2afff",
+        "hardware/printed-parts/enclosure/display-cover/display-cover.step.mesh": "bc5a8ae32ba86712cbedba19bcd58106fb47d5998e659b571e304bdf09deb2d8",
+        "hardware/printed-parts/enclosure/display-cover/status-plate-fasteners.step.mesh": "eed9a4e6062aee47ea218dfd1e9c36861cd3562e15f24c1dde946e0a10937fab",
+        "hardware/printed-parts/enclosure/display-cover/status-plate.step.mesh": "b46ea662bdde98c44d4099e84d2d99d97b3e43011e16463c8a0e68e969b9251c",
+        "hardware/printed-parts/enclosure/display-gasket/display-gasket.step.mesh": "74d9f97b3c3fdeaa64519c6e40016621b597cca7c19d7a0f765ac965a5fe5460",
+        "hardware/printed-parts/enclosure/enclosure/enclosure-back-bottom.step.mesh": "fc4aebc991d75b1148774b739338764a11549c8d638cb0da7d2aa00b8bbe9aeb",
+        "hardware/printed-parts/enclosure/enclosure/enclosure-back-top.step.mesh": "1cc30ba000cea7e53aa46e9b0e609c2ec720d8673d236a3531735c3af2abb86a",
+        "hardware/printed-parts/enclosure/enclosure/enclosure-front-bottom.step.mesh": "05677615c85ef4f241dac211591377d50053f6d2e722193014992440251cf859",
+        "hardware/printed-parts/enclosure/enclosure/enclosure-front-top.step.mesh": "386a39e7b7537b3b47934a4c077941b64da6b8e5842c7fa3fb08d4900de9cb53",
+        "hardware/printed-parts/enclosure/enclosure/enclosure-pump-retainer-seated.step.mesh": "6d4567da4e52661880f29ec3e1a09d663bdc3e6b2cbf45247648c01ab3769be5",
+        "hardware/printed-parts/enclosure/enclosure/leak-stick-board.step.mesh": "554fa5d7046d7fbf5d97e7428d5d6b5f5872c133dab024dda0714c3905671afa",
+        "hardware/printed-parts/enclosure/equipment-clamps/equipment-clamps-installed.step.mesh": "f3a2689b79b1784404cb7d6cb37941e67c846e5331b9234d45ac5f24835b0c91",
+        "hardware/printed-parts/enclosure/nameplate/nameplate-001.step.mesh": "5b5fb3c0fda43cce6b0c373734314ffc43a7d70eb031289705dcc8a0b911971a",
+        "hardware/printed-parts/enclosure/nameplate/nameplate-fasteners.step.mesh": "2f4c8fd4949886505480f6e8e3a9dd45bb95e5fad2500b1976d85f030d81668b",
+        "hardware/printed-parts/enclosure/rear-equipment-caps/rear-equipment-caps-installed.step.mesh": "90f8046147fea778be41f63fd86cee8de9fe99d58bb60fe67a5ef16459be249c",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-carb.step.mesh": "9bea139fb5bedd4892e6f9e9f7eff73bdc7a80cef9ceefffe9aeaff673580546",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-co2.step.mesh": "b4957cec33c75f50fa476ebe102cefa33a546ddd8904d57b0255283b33bf557a",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-drain.step.mesh": "d4398da439cb2e43d821db1537394ff3aac7cbd57603daa5de90a447cc7d69b1",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-flavor-a.step.mesh": "a628915074a3b4dd51bb2edc935166a666298146ee92b2d7771c78b753ffe44f",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-flavor-b.step.mesh": "cfd41bbf2d4903f8b314b7381ef56f48f127eee9eb796da3d6ed7a8e90cf1238",
+        "hardware/printed-parts/enclosure/rear-identification/rear-label-water.step.mesh": "11e90a08d39345bff223c7f8a3b9f98a0f2bc2306228198bb712d634d4eeeee6",
+        "hardware/printed-parts/refrigeration/fuse-clamp/fuse-clamp.step.mesh": "cba2f594fc8b6de6632ed0c7a20821a60f16afbf760b8f74cb9e29d1cf0de874",
+        "hardware/printed-parts/soda-bend-holder/soda-bend-holder.step.mesh": "49412654bc3f306644a8aa48453e9ffccf2f16aa07409fc8b7870abb60839489",
+        "hardware/printed-parts/zone-c/funnel-cover/funnel-cover.step.mesh": "f6320bafee88b98c0d575dbfd4e635a1e03667af4f2a3b28a26f54382206ebe7",
+        "hardware/printed-parts/zone-c/funnel/elbow-cradle.step.mesh": "44382be304e74eacdb0d8de50470c9f4844d25fbd1b1a423d8a9da70a89404c2",
+        "hardware/printed-parts/zone-c/funnel/funnel-frame.step.mesh": "378990aa8b75c3cd2812314a529b4e5463c42d4d7e4f1faaeae356a0ffc4c29f",
+        "hardware/printed-parts/zone-c/funnel/funnel.step.mesh": "1ec2f5ec3e0f447bf4d003f25cf18205bfd61bd1baffe32f20cb6338b7566adf",
+        "hardware/reference/asse1022-threaded-chain/asse1022-threaded-chain.step.mesh": "175180c4469d66cfcee11384affc3f513fa0b206c97851aea06d82c405da4e0e",
+        "hardware/reference/compact-inline-candidates/geometry/candidate-regulator.step.mesh": "cbef3094ad0ff719aa66eef66783304cf5f462d7153aa4b85015427f45a6619e",
+        "hardware/reference/iec-c14-inlet/iec-c14-inlet.step.mesh": "48d018c3f64efaabbce9c099f59c058ecfbacaba6838816ca3ed1604db1a88f9",
+        "hardware/reference/jg-bulkhead-union/jg-bulkhead-union.step.mesh": "3cd20fc9658b32fd7a78f1b08e2ec6b716c811a2bb6319a70be48471da7a62b6",
+        "hardware/reference/jg-pp0208e-tee/jg-pp0208e-tee.step.mesh": "cd75b8c89c2071ad917347c119cd43d1631f12af63256cf922587779a2c7b019",
+        "hardware/reference/meanwell-irm90/meanwell-irm90.step.mesh": "c5ab179f21d889cb99dc038d5f9f9cdcf3e25e092b7560645c565bcdc94dcb00",
+        "hardware/reference/multiplex-asse1022/multiplex-asse1022.step.mesh": "4c56e8cc49633d784f0488d69ccbd099be427ab48ec0bae29f91c5d277230b48",
+        "hardware/reference/neofit-acvus44-check/neofit-acvus44-check.step.mesh": "5e221eba998f9ddfdaa156b4697e486c3580bd7c5493920a869d5153ed810f0f",
+        "hardware/reference/neofit-flavor-reducer/neofit-flavor-reducer.step.mesh": "e6f5144ed1b80765513497a1af723b19ac4241d58d5b3b6ebb9972e11472344d",
+        "hardware/reference/riteav-keystone/riteav-keystone.step.mesh": "a8a6a67fd8f85773198854a4c3fa3469b2348a4e6c48ebf3de5375c02928a2bc",
+        "hardware/reference/sf76e-thermal-fuse/sf76e-thermal-fuse.step.mesh": "c4882921c1250afe714a660f812b691260cd25492186fd489bb9280f08995e2a",
+        "hardware/reference/yzmsz-water-regulator/geometry/yzmsz-water-regulator.step.mesh": "4baeedc052b285056e6f4e57189aebc5187a82fc320ad96e5526a1535e065513"
+      },
+      "src": "ae6f349d58782e056a8799f45c2431695b31ffaaf154e67218fb1db46be08619",
+      "step_export": false
+    },
+    "resident": false,
+    "scene": "hardware/manifold-layout/enclosure-assembly.step.mesh",
+    "solids": 737,
+    "triangles": 9008708,
+    "units": "mm"
+  }
+}

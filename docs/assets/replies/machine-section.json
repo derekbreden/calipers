@@ -1,0 +1,2934 @@
+{
+  "elapsed_ms": 3.882333,
+  "ok": true,
+  "result": {
+    "data": {
+      "part": {
+        "id": "#11",
+        "name": "tee-y-a"
+      },
+      "section": {
+        "coplanar_triangles": [],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "offset_mm": 250.0,
+        "segments": [
+          {
+            "face": 0,
+            "points": [
+              [
+                29.350000381469727,
+                166.239990234375,
+                250.0
+              ],
+              [
+                29.328173337648987,
+                165.89027320308048,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 0
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.338291404182517,
+                166.55292640146712,
+                250.0
+              ],
+              [
+                29.350000381469727,
+                166.239990234375,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.328173337648987,
+                165.89027320308048,
+                250.0
+              ],
+              [
+                29.29567527770996,
+                165.3695831298828,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.338291404182517,
+                166.55292640146712,
+                250.0
+              ],
+              [
+                29.330427169799805,
+                166.7631072998047,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 3
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.309638087147984,
+                166.97086120591024,
+                250.0
+              ],
+              [
+                29.330427169799805,
+                166.7631072998047,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 4
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.309638087147984,
+                166.97086120591024,
+                250.0
+              ],
+              [
+                29.29567527770996,
+                167.1103973388672,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 5
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.29567527770996,
+                165.3695831298828,
+                250.0
+              ],
+              [
+                29.096653898090093,
+                164.62682910615695,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 6
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                29.096653898090093,
+                164.62682910615695,
+                250.0
+              ],
+              [
+                28.80033302307129,
+                163.5209503173828,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 7
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.999354402691157,
+                168.21628525566885,
+                250.0
+              ],
+              [
+                29.29567527770996,
+                167.1103973388672,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 8
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.999354402691157,
+                168.21628525566885,
+                250.0
+              ],
+              [
+                28.80033302307129,
+                168.95904541015625,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 9
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.80033302307129,
+                163.5209503173828,
+                250.0
+              ],
+              [
+                28.678679555220615,
+                163.26833228757212,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 10
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.678679555220615,
+                163.26833228757212,
+                250.0
+              ],
+              [
+                28.49755096435547,
+                162.8922119140625,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 11
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.619204432206143,
+                169.33515665563837,
+                250.0
+              ],
+              [
+                28.80033302307129,
+                168.95904541015625,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 12
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.619204432206143,
+                169.33515665563837,
+                250.0
+              ],
+              [
+                28.49755096435547,
+                169.5877685546875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 13
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.49755096435547,
+                162.8922119140625,
+                250.0
+              ],
+              [
+                28.13631269941159,
+                162.37631446009965,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 14
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                28.13631269941159,
+                162.37631446009965,
+                250.0
+              ],
+              [
+                27.598468780517578,
+                161.6082000732422,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 15
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.959707045461457,
+                170.35589206957246,
+                250.0
+              ],
+              [
+                28.49755096435547,
+                169.5877685546875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 16
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.959707045461457,
+                170.35589206957246,
+                250.0
+              ],
+              [
+                27.598468780517578,
+                170.87179565429688,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 17
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.598468780517578,
+                161.6082000732422,
+                250.0
+              ],
+              [
+                27.55141748463029,
+                161.5562050845072,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 18
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.55141748463029,
+                161.5562050845072,
+                250.0
+              ],
+              [
+                27.48136329650879,
+                161.47879028320312,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 19
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.52841459239608,
+                170.94921045560096,
+                250.0
+              ],
+              [
+                27.598468780517578,
+                170.87179565429688,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 20
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.52841459239608,
+                170.94921045560096,
+                250.0
+              ],
+              [
+                27.48136329650879,
+                171.00120544433594,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 21
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.48136329650879,
+                161.47879028320312,
+                250.0
+              ],
+              [
+                27.28064599497419,
+                161.2830166745162,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 22
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.28064599497419,
+                161.2830166745162,
+                250.0
+              ],
+              [
+                26.981800079345703,
+                160.9915313720703,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 23
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.182517380880302,
+                171.29269074678183,
+                250.0
+              ],
+              [
+                27.48136329650879,
+                171.00120544433594,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 24
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                27.182517380880302,
+                171.29269074678183,
+                250.0
+              ],
+              [
+                26.981800079345703,
+                171.48846435546875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 25
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                26.981800079345703,
+                160.9915313720703,
+                250.0
+              ],
+              [
+                26.277554135282383,
+                160.53667791089535,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 26
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                26.277554135282383,
+                160.53667791089535,
+                250.0
+              ],
+              [
+                25.2290096282959,
+                159.8594512939453,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 27
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.93325557235922,
+                172.1656818443913,
+                250.0
+              ],
+              [
+                26.981800079345703,
+                171.48846435546875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 28
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.93325557235922,
+                172.1656818443913,
+                250.0
+              ],
+              [
+                25.2290096282959,
+                172.6205291748047,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 29
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.2290096282959,
+                159.8594512939453,
+                250.0
+              ],
+              [
+                25.16473778955011,
+                159.83140919059974,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 30
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.16473778955011,
+                159.83140919059974,
+                250.0
+              ],
+              [
+                25.06904411315918,
+                159.78965759277344,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 31
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.13331595190497,
+                172.662280772631,
+                250.0
+              ],
+              [
+                25.2290096282959,
+                172.6205291748047,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 32
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.13331595190497,
+                172.662280772631,
+                250.0
+              ],
+              [
+                25.06904411315918,
+                172.69032287597656,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 33
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                25.06904411315918,
+                159.78965759277344,
+                250.0
+              ],
+              [
+                24.326287790397746,
+                159.59064081122474,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 34
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                24.326287790397746,
+                159.59064081122474,
+                250.0
+              ],
+              [
+                23.22040557861328,
+                159.29432678222656,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 35
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                23.963161901374715,
+                172.98664603300224,
+                250.0
+              ],
+              [
+                25.06904411315918,
+                172.69032287597656,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 36
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                23.963161901374715,
+                172.98664603300224,
+                250.0
+              ],
+              [
+                23.22040557861328,
+                173.1856689453125,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 37
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                23.22040557861328,
+                159.29432678222656,
+                250.0
+              ],
+              [
+                22.660510714361966,
+                159.28036090740775,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 38
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.520973048714627,
+                159.25066349844275,
+                250.0
+              ],
+              [
+                22.000672110132165,
+                159.26718416691054,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 39
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.660510714361966,
+                159.28036090740775,
+                250.0
+              ],
+              [
+                22.520973048714627,
+                159.25066349844275,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 40
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.000672110132165,
+                159.26718416691054,
+                250.0
+              ],
+              [
+                21.79489534681742,
+                159.26205132376344,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 41
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.386783902337253,
+                173.20646259197807,
+                250.0
+              ],
+              [
+                23.22040557861328,
+                173.1856689453125,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 42
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.386783902337253,
+                173.20646259197807,
+                250.0
+              ],
+              [
+                22.247246236689914,
+                173.23614773941998,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 44
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                22.247246236689914,
+                173.23614773941998,
+                250.0
+              ],
+              [
+                21.8290273122767,
+                173.22058385992506,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 47
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.8290273122767,
+                173.22058385992506,
+                250.0
+              ],
+              [
+                21.64677739312619,
+                173.190786165717,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 48
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.64677739312619,
+                173.190786165717,
+                250.0
+              ],
+              [
+                21.246059942491982,
+                173.14908540598324,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 49
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.79489534681742,
+                159.26205132376344,
+                250.0
+              ],
+              [
+                21.769221273229054,
+                159.2642977875991,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 52
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.092401010035044,
+                159.35573216488487,
+                250.0
+              ],
+              [
+                21.769221273229054,
+                159.2642977875991,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 54
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.092401010035044,
+                159.35573216488487,
+                250.0
+              ],
+              [
+                21.04180910438813,
+                159.36335736509028,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 56
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                21.246059942491982,
+                173.14908540598324,
+                250.0
+              ],
+              [
+                20.64163254489563,
+                173.02832578638427,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 58
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                20.424997345531786,
+                159.54171858123738,
+                250.0
+              ],
+              [
+                21.04180910438813,
+                159.36335736509028,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 60
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                20.64163254489563,
+                173.02832578638427,
+                250.0
+              ],
+              [
+                20.610725088206255,
+                173.01751038266096,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 64
+          },
+          {
+            "face": 0,
+            "points": [
+              [
+                20.610725088206255,
+                173.01751038266096,
+                250.0
+              ],
+              [
+                20.42499244378336,
+                172.96522710345806,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 65
+          },
+          {
+            "face": 1,
+            "points": [
+              [
+                15.887695639463454,
+                159.54166151710047,
+                250.0
+              ],
+              [
+                20.424997345531786,
+                159.54171858123738,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 297
+          },
+          {
+            "face": 1,
+            "points": [
+              [
+                10.65000057220459,
+                159.5459527562141,
+                250.0
+              ],
+              [
+                15.887695639463454,
+                159.54166151710047,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 298
+          },
+          {
+            "face": 1,
+            "points": [
+              [
+                20.42499244378336,
+                172.96522710345806,
+                250.0
+              ],
+              [
+                17.86880064046375,
+                172.95080059365705,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 302
+          },
+          {
+            "face": 1,
+            "points": [
+              [
+                10.65000057220459,
+                172.9489706190406,
+                250.0
+              ],
+              [
+                17.86880064046375,
+                172.95080059365705,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 305
+          },
+          {
+            "face": 4,
+            "points": [
+              [
+                10.65000057220459,
+                159.5459527562141,
+                250.0
+              ],
+              [
+                10.540713978510324,
+                159.1071780686099,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 744
+          },
+          {
+            "face": 4,
+            "points": [
+              [
+                10.540713978510324,
+                159.1071780686099,
+                250.0
+              ],
+              [
+                10.350000381469727,
+                158.41714447716683,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 745
+          },
+          {
+            "face": 4,
+            "points": [
+              [
+                10.537434753030103,
+                173.38622803622962,
+                250.0
+              ],
+              [
+                10.65000057220459,
+                172.9489706190406,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 746
+          },
+          {
+            "face": 4,
+            "points": [
+              [
+                10.537434753030103,
+                173.38622803622962,
+                250.0
+              ],
+              [
+                10.350000381469727,
+                174.15330425898424,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 749
+          },
+          {
+            "face": 4,
+            "points": [
+              [
+                10.350000381469727,
+                158.41714447716683,
+                250.0
+              ],
+              [
+                10.350000381469727,
+                158.32669146855483,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 791
+          },
+          {
+            "face": 7,
+            "points": [
+              [
+                10.350000381469727,
+                158.32669146855483,
+                250.0
+              ],
+              [
+                7.9898410435975915,
+                158.32669146855483,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 983
+          },
+          {
+            "face": 7,
+            "points": [
+              [
+                4.849999904632568,
+                174.15330425898424,
+                250.0
+              ],
+              [
+                7.210159242504703,
+                174.15330425898424,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 985
+          },
+          {
+            "face": 7,
+            "points": [
+              [
+                7.2101592425047025,
+                174.15330425898424,
+                250.0
+              ],
+              [
+                10.350000381469727,
+                174.15330425898424,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 986
+          },
+          {
+            "face": 7,
+            "points": [
+              [
+                4.849999904632568,
+                158.32669146855483,
+                250.0
+              ],
+              [
+                7.989841043597592,
+                158.32669146855483,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 988
+          },
+          {
+            "face": 10,
+            "points": [
+              [
+                4.849999904632568,
+                158.63952352354286,
+                250.0
+              ],
+              [
+                4.849999904632568,
+                158.7707097500612,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1169
+          },
+          {
+            "face": 10,
+            "points": [
+              [
+                4.849999904632568,
+                158.32669146855483,
+                250.0
+              ],
+              [
+                4.849999904632568,
+                158.63952352354286,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1170
+          },
+          {
+            "face": 10,
+            "points": [
+              [
+                4.849999904632568,
+                173.90284595082326,
+                250.0
+              ],
+              [
+                4.849999904632568,
+                174.15330425898424,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1172
+          },
+          {
+            "face": 10,
+            "points": [
+              [
+                4.849999904632568,
+                173.70928597747786,
+                250.0
+              ],
+              [
+                4.849999904632568,
+                173.90284595082326,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1173
+          },
+          {
+            "face": 13,
+            "points": [
+              [
+                4.849999904632568,
+                158.7707097500612,
+                250.0
+              ],
+              [
+                3.777804672455413,
+                158.7707097500612,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1345
+          },
+          {
+            "face": 13,
+            "points": [
+              [
+                2.0999999046325684,
+                173.70928597747786,
+                250.0
+              ],
+              [
+                3.172195136809724,
+                173.70928597747786,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1347
+          },
+          {
+            "face": 13,
+            "points": [
+              [
+                3.1721951368097234,
+                173.70928597747786,
+                250.0
+              ],
+              [
+                4.849999904632568,
+                173.70928597747786,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1348
+          },
+          {
+            "face": 13,
+            "points": [
+              [
+                2.0999999046325684,
+                158.7707097500612,
+                250.0
+              ],
+              [
+                3.7778046724554133,
+                158.7707097500612,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1350
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                159.5317077093803,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                160.39527193138625,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1512
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                160.39527193138625,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                160.9103031507846,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1514
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                158.7707097500612,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                159.5317077093803,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1517
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                172.3044558983935,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                173.70928597747786,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1519
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                171.569679484071,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                171.78618667097518,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1520
+          },
+          {
+            "face": 16,
+            "points": [
+              [
+                2.0999999046325684,
+                171.78618667097518,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                172.3044558983935,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1521
+          },
+          {
+            "face": 19,
+            "points": [
+              [
+                2.0999999046325684,
+                160.9103031507846,
+                250.0
+              ],
+              [
+                0.2981112452361754,
+                160.9103031507846,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1685
+          },
+          {
+            "face": 19,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                171.569679484071,
+                250.0
+              ],
+              [
+                1.8018882779266892,
+                171.569679484071,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1687
+          },
+          {
+            "face": 19,
+            "points": [
+              [
+                1.8018882779266892,
+                171.569679484071,
+                250.0
+              ],
+              [
+                2.0999999046325684,
+                171.569679484071,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1688
+          },
+          {
+            "face": 19,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                160.9103031507846,
+                250.0
+              ],
+              [
+                0.29811124523617527,
+                160.9103031507846,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1690
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                161.80756624370042,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                162.91788359931365,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1832
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                163.34281745744693,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                163.75269664207605,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1833
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                162.91788359931365,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                163.34281745744693,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1834
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                161.45296489896023,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                161.80756624370042,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1838
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                168.7470016697134,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                170.23731081995925,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1839
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                170.23731081995925,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                170.6639870773063,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1840
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                160.9103031507846,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                161.19251951234608,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1841
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                161.19251951234608,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                161.45296489896023,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1842
+          },
+          {
+            "face": 22,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                170.6639870773063,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                171.569679484071,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1843
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.489538192749023,
+                166.7132110595703,
+                250.0
+              ],
+              [
+                25.4837299997205,
+                166.74873496377344,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1872
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.482572871983603,
+                166.1545293061952,
+                250.0
+              ],
+              [
+                25.489538192749023,
+                166.7132110595703,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1873
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.4837299997205,
+                166.74873496377344,
+                250.0
+              ],
+              [
+                25.476764678955078,
+                166.7913360595703,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1874
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.482572871983603,
+                166.1545293061952,
+                250.0
+              ],
+              [
+                25.476764678955078,
+                165.68865966796875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1875
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.249068270328884,
+                165.08653644561795,
+                250.0
+              ],
+              [
+                25.476764678955078,
+                165.68865966796875,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1876
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.476764678955078,
+                166.7913360595703,
+                250.0
+              ],
+              [
+                25.286894788142796,
+                167.2934303665164,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1877
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.286894788142796,
+                167.2934303665164,
+                250.0
+              ],
+              [
+                25.0591983795166,
+                167.8955535888672,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1878
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.249068270328884,
+                165.08653644561795,
+                250.0
+              ],
+              [
+                25.0591983795166,
+                164.58444213867188,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1879
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                24.48465354232572,
+                164.00989314121773,
+                250.0
+              ],
+              [
+                25.0591983795166,
+                164.58444213867188,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1880
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                25.0591983795166,
+                167.8955535888672,
+                250.0
+              ],
+              [
+                24.580100943758264,
+                168.37464755549425,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1881
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                24.580100943758264,
+                168.37464755549425,
+                250.0
+              ],
+              [
+                24.005556106567383,
+                168.94918823242188,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1882
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                24.48465354232572,
+                164.00989314121773,
+                250.0
+              ],
+              [
+                24.005556106567383,
+                163.53079223632812,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1883
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                23.40342976401915,
+                163.303101028031,
+                250.0
+              ],
+              [
+                24.005556106567383,
+                163.53079223632812,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1884
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                24.005556106567383,
+                168.94918823242188,
+                250.0
+              ],
+              [
+                23.50345919777284,
+                169.1390607250826,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1885
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                23.50345919777284,
+                169.1390607250826,
+                250.0
+              ],
+              [
+                22.90133285522461,
+                169.36676025390625,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1886
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                23.40342976401915,
+                163.303101028031,
+                250.0
+              ],
+              [
+                22.90133285522461,
+                163.1132354736328,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1887
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                22.399944696505553,
+                163.0693717936054,
+                250.0
+              ],
+              [
+                22.90133285522461,
+                163.1132354736328,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1888
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                22.30713311075233,
+                163.06821483448147,
+                250.0
+              ],
+              [
+                22.399944696505553,
+                163.0693717936054,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1889
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                22.90133285522461,
+                169.36676025390625,
+                250.0
+              ],
+              [
+                22.399944696505553,
+                169.41062393393366,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1890
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                22.399944696505553,
+                169.41062393393366,
+                250.0
+              ],
+              [
+                21.956310342842016,
+                169.37976975514073,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1891
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.956310342842016,
+                169.37976975514073,
+                250.0
+              ],
+              [
+                21.88434736415575,
+                169.38066682229132,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1892
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                22.30713311075233,
+                163.06821483448147,
+                250.0
+              ],
+              [
+                21.84429223035566,
+                163.10553913442013,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1896
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.737734003038092,
+                169.35518799630626,
+                250.0
+              ],
+              [
+                21.88434736415575,
+                169.38066682229132,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1898
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.78741395639805,
+                163.12230957174302,
+                250.0
+              ],
+              [
+                21.84429223035566,
+                163.10553913442013,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1899
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.737734003038092,
+                169.35518799630626,
+                250.0
+              ],
+              [
+                21.074546535398323,
+                169.14365944903017,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1900
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.074546535398323,
+                169.14365944903017,
+                250.0
+              ],
+              [
+                21.05078434856343,
+                169.13697376990683,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1901
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.78741395639805,
+                163.12230957174302,
+                250.0
+              ],
+              [
+                21.515271937484453,
+                163.1790404327195,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1906
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.515271937484453,
+                163.1790404327195,
+                250.0
+              ],
+              [
+                21.060982763598524,
+                163.33842869474165,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1908
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.05078434856343,
+                169.13697376990683,
+                250.0
+              ],
+              [
+                20.98047979594511,
+                169.10433577428768,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1910
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                20.98047979594511,
+                169.10433577428768,
+                250.0
+              ],
+              [
+                20.42499785149203,
+                168.7514149824129,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1911
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.060982763598524,
+                163.33842869474165,
+                250.0
+              ],
+              [
+                21.039498391916922,
+                163.35155743491097,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1913
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                21.039498391916922,
+                163.35155743491097,
+                250.0
+              ],
+              [
+                20.736145319096,
+                163.50633737728634,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1914
+          },
+          {
+            "face": 23,
+            "points": [
+              [
+                20.736145319096,
+                163.50633737728634,
+                250.0
+              ],
+              [
+                20.425000957706295,
+                163.72345695342347,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 1920
+          },
+          {
+            "face": 24,
+            "points": [
+              [
+                17.537533783561944,
+                168.75150280807492,
+                250.0
+              ],
+              [
+                20.42499785149203,
+                168.7514149824129,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2111
+          },
+          {
+            "face": 24,
+            "points": [
+              [
+                20.425000957706295,
+                163.72345695342347,
+                250.0
+              ],
+              [
+                16.083335155592643,
+                163.7239479883916,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2113
+          },
+          {
+            "face": 24,
+            "points": [
+              [
+                17.537533783561944,
+                168.75150280807492,
+                250.0
+              ],
+              [
+                -3.8146970382513246e-7,
+                168.7470016697134,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2116
+          },
+          {
+            "face": 24,
+            "points": [
+              [
+                10.106313295631814,
+                163.75095067173123,
+                250.0
+              ],
+              [
+                16.083335155592643,
+                163.7239479883916,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2117
+          },
+          {
+            "face": 24,
+            "points": [
+              [
+                -3.8146970382513246e-7,
+                163.75269664207605,
+                250.0
+              ],
+              [
+                10.106313295631812,
+                163.75095067173123,
+                250.0
+              ]
+            ],
+            "sources": [
+              {
+                "op": "import",
+                "src": "hardware/reference/tee-connector/tee-connector.step"
+              }
+            ],
+            "triangle": 2126
+          }
+        ]
+      }
+    },
+    "digest": "558686fafc40a8fbad36d86a0106cf8b56e42a8502aa537340fb53b833ec9d8b",
+    "format": "payload",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 3.2575,
+    "resident": false,
+    "scene": "hardware/manifold-layout/enclosure-assembly.step.mesh",
+    "units": "mm"
+  }
+}

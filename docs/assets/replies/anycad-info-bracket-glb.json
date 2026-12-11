@@ -1,0 +1,33 @@
+{
+  "elapsed_ms": 1.71525,
+  "ok": true,
+  "result": {
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        120.0,
+        80.0,
+        59.79999923706055
+      ]
+    ],
+    "digest": "f744e9a91479cf56c492a85181a1006503f460a322082505b86adfedc7fb39bf",
+    "features": 0,
+    "file_units": "mm",
+    "file_up": "y",
+    "format": "glb",
+    "frame": "world millimetres, +Z up",
+    "load_ms": 1.6970830000000001,
+    "meta": {
+      "generator": "Open CASCADE Technology 7.8 [dev.opencascade.org]"
+    },
+    "resident": false,
+    "scene": "bracket.glb",
+    "solids": 10,
+    "triangles": 11076,
+    "units": "mm"
+  }
+}
